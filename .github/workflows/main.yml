@@ -1,0 +1,13 @@
+name: Disable Workflow
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  disable:
+   runs-on: ubuntu-latest
+
+   steps:
+     - name: Santosh
+       run: echo "Disable workflow Devops"
